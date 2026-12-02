@@ -1,0 +1,35 @@
+---
+title: "Welcome"
+format: html
+editor: visual
+html:
+    code-fold: true
+    code-tools: false
+execute:
+  warning: false
+  message: false
+---
+
+Hi,
+
+Welcome to my webpage, where I try to post interesting things about statistics and other stuff.
+
+Many of these topics may be considered rather rudimentary while others are a touch more sophisticated. Typically, I like to write about things that either confused me in the past, confuse me in the present, or some combination of the two.
+
+A recurring theme is the use of simulations to help illustrate various phenomena in statistics, and to aid in understanding the underlying mathematical theory.
+
+You can get in touch at residualramifications (at) protonmail (dot) com.
+
+Here are some links to topics in statistics/econometrics that you can read about on this webpage.
+
+## Miscellaneous Topics
+
+-   [Laws of Large Numbers](Laws-of-Large-Numbers.html)
+-   [The Central Limit Theorem](CLT.html) \# Note: Still under construction. Please be patient :)
+-   [Finit and Asymptotic Properties of OLS](Finite-And-Asymptotic-Properites-Of-OLS.html)
+-   [Leverage and Outliers](Leverage%20and%20Outliers.html)
+-   [Measurement Error](Measurement%20Error.html)
+
+## Time Series Modelling
+
+\# Coming soon!
